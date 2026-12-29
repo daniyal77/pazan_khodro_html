@@ -4,20 +4,370 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="noindex, nofollow">
-
-    <title>پازان خودرو | محیط توسعه</title>
+    <meta name="theme-color" content="#191511">
+    <title>پازن خودرو</title>
+    <link rel="stylesheet" href="/src/styles/main.css">
 </head>
 <body>
-    <main class="p-8">
-        <h1 class="text-3xl font-bold text-green-600">
-            پازان خودرو
-        </h1>
+    <header class="site-header">
+        <a class="wordmark" href="#home">
+            <img src="/images/header-logo.svg" alt="پازن خودرو" width="187" height="64">
+        </a>
+        <button class="menu-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false" aria-label="باز کردن منو" hidden>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </button>
+        <nav id="primary-navigation" aria-label="منوی اصلی">
+            <a href="#home">صفحه اصلی</a>
+            <a href="#products">محصولات</a>
+            <a href="#presale">فروش</a>
+            <a href="#after-sales">خدمات پس از فروش</a>
+            <a href="#blog">بلاگ</a>
+        </nav>
+        <div class="menu-backdrop" aria-hidden="true"></div>
+    </header>
 
-        <p class="mt-4 text-gray-600">
-            محیط توسعه پروژه آماده است.
-        </p>
+    <main>
+        <section class="hero" id="home" aria-label="خودروهای منتخب پازن">
+            <div class="hero-media" aria-hidden="true">
+                <img class="is-current" src="/images/camry-desktop.webp" alt="" fetchpriority="high">
+                <img src="/images/lc300-desktop-1.webp" alt="" decoding="async">
+                <img src="/images/leopard8-desktop.webp" alt="" decoding="async">
+            </div>
+
+            <div class="hero-copy" aria-live="polite">
+                <p class="model-name" lang="en" dir="ltr">TOYOTA CAMRY</p>
+                <h1>تویوتا کمری</h1>
+                <button type="button" class="hero-link" aria-haspopup="dialog">معرفی خودرو</button>
+            </div>
+
+            <div class="hero-controls" role="group" aria-label="انتخاب خودرو">
+                <button type="button" class="step previous" aria-label="خودروی قبلی"></button>
+                <button type="button" class="slide-button" aria-pressed="true" data-model="TOYOTA CAMRY" data-title="تویوتا کمری">کمری</button>
+                <button type="button" class="slide-button" aria-pressed="false" data-model="TOYOTA LAND CRUISER 300" data-title="تویوتا لندکروزر ۳۰۰">لندکروزر</button>
+                <button type="button" class="slide-button" aria-pressed="false" data-model="BYD LEOPARD 8" data-title="بی‌وای‌دی لئوپارد ۸">لئوپارد ۸</button>
+                <button type="button" class="step next" aria-label="خودروی بعدی"></button>
+            </div>
+        </section>
+
+        <section class="about" id="about" aria-labelledby="about-title">
+            <div class="about-panel">
+                <img class="about-image" src="/images/about-us-index.jpg" alt="یک کامیون و یک خودروی شاسی‌بلند مقابل ساختمان" width="992" height="556" loading="lazy" decoding="async">
+                <div class="about-identity">
+                    <p class="about-label">درباره ما</p>
+                    <h2 id="about-title">پازن خودرو</h2>
+                    <p class="about-description">پازن خودرو در زمینهٔ واردات و عرضهٔ خودروهای سواری فعالیت می‌کند. در اینجا می‌توانید با مدل‌های مختلف آشنا شوید و اطلاعات موردنیاز برای انتخاب خودروی متناسب با نیازتان را پیدا کنید.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="products" id="products" aria-labelledby="products-title">
+            <div class="product-brands">
+               
+                <div class="brand-viewport" dir="ltr" role="group" aria-labelledby="product-brands-title">
+                    <div class="brand-track">
+                        <ul class="brand-list">
+                            <li><img src="/images/brands/2.webp" alt="فراری"></li>
+                            <li><img src="/images/brands/8.webp" alt="میتسوبیشی"></li>
+                            <li><img src="/images/brands/10.webp" alt="مرسدس‌بنز"></li>
+                            <li><img src="/images/brands/11.webp" alt="رنو"></li>
+                            <li><img src="/images/brands/12.webp" alt="رولزرویس"></li>
+                            <li><img src="/images/brands/13.webp" alt="نشان تجاری"></li>
+                            <li><img src="/images/brands/16.webp" alt="ولوو"></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="product-showcase">
+                <div class="product-heading">
+                    <p>خودروهای ما</p>
+                    <h2 id="products-title">معرفی خودروهای منتخب</h2>
+                </div>
+                <div class="product-controls" role="group" aria-label="انتخاب محصول" hidden>
+                    <button class="product-model" type="button" aria-pressed="true">تویوتا کمری</button>
+                    <button class="product-model" type="button" aria-pressed="false">تویوتا کرولا</button>
+                    <button class="product-model" type="button" aria-pressed="false">لئوپارد ۸</button>
+                    <div class="product-arrows">
+                        <button class="carousel-arrow carousel-previous product-previous" type="button" aria-label="محصول قبلی"></button>
+                        <button class="carousel-arrow carousel-next product-next" type="button" aria-label="محصول بعدی"></button>
+                    </div>
+                </div>
+                <div class="product-grid" aria-live="polite">
+                    <article class="product-card">
+                        <div class="product-identity">
+                            <p class="model-name" lang="en" dir="ltr">TOYOTA CAMRY LIMITED HEV</p>
+                            <h3>تویوتا کمری هیبرید ۲۰۲۶</h3>
+                        </div>
+                        <div class="product-stage">
+                            <img src="/images/index-camry.webp" alt="تویوتا کمری هیبرید ۲۰۲۶" width="1000" height="550" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-copy">
+                            <dl class="product-specs">
+                                <div><dt>توان</dt><dd>۲۲۵ اسب‌بخار</dd></div>
+                                <div><dt>گشتاور</dt><dd>۲۲۱ نیوتن‌متر</dd></div>
+                                <div><dt>گیربکس</dt><dd><bdi>E-CVT</bdi></dd></div>
+                            </dl>
+                            <button class="product-action" type="button" aria-haspopup="dialog">مشاهده مشخصات</button>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-identity">
+                            <p class="model-name" lang="en" dir="ltr">TOYOTA COROLLA</p>
+                            <h3>تویوتا کرولا</h3>
+                        </div>
+                        <div class="product-stage">
+                            <img src="/images/index-corolla.webp" alt="تویوتا کرولا" width="1000" height="550" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-copy">
+                            <dl class="product-specs">
+                                <div><dt>توان نمونه</dt><dd>۱۳۹ اسب‌بخار</dd></div>
+                                <div><dt>گشتاور نمونه</dt><dd>۱۷۲ نیوتن‌متر</dd></div>
+                                <div><dt>گیربکس نمونه</dt><dd><bdi>CVT</bdi></dd></div>
+                            </dl>
+                            <button class="product-action" type="button" aria-haspopup="dialog">مشاهده مشخصات</button>
+                        </div>
+                    </article>
+                    <article class="product-card">
+                        <div class="product-identity">
+                            <p class="model-name" lang="en" dir="ltr">BYD LEOPARD 8</p>
+                            <h3>بی‌وای‌دی لئوپارد ۸ مدل ۲۰۲۵</h3>
+                        </div>
+                        <div class="product-stage">
+                            <img src="/images/index-leopard8.webp" alt="بی‌وای‌دی لئوپارد ۸ مدل ۲۰۲۵" width="1000" height="550" loading="lazy" decoding="async">
+                        </div>
+                        <div class="product-copy">
+                            <dl class="product-specs">
+                                <div><dt>توان</dt><dd>۷۳۰ اسب‌بخار</dd></div>
+                                <div><dt>گشتاور</dt><dd>۷۶۰ نیوتن‌متر</dd></div>
+                                <div><dt>گیربکس</dt><dd><bdi>DHT</bdi></dd></div>
+                            </dl>
+                            <button class="product-action" type="button" aria-haspopup="dialog">مشاهده مشخصات</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-section why-pazan" id="why-pazan" aria-labelledby="why-title">
+            <div class="section-shell why-layout">
+                <h2 id="why-title">چرا پازن خودرو؟</h2>
+                <img class="why-car" src="/images/car-top.webp" alt="" width="369" height="793" loading="lazy" decoding="async">
+                <ul class="benefit-grid">
+                    <li>
+                        <svg class="benefit-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v5c0 5 4 8 8 10 4-2 8-5 8-10V6l-8-3Z"/><path d="m8 12 3 3 5-6"/></svg>
+                        <h3>اصالت کیفیت</h3><p>شناخت اصالت خودرو و توجه به کیفیت ساخت و تجهیزات.</p>
+                    </li>
+                    <li>
+                        <svg class="benefit-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H5v18h14V8l-5-5Z"/><path d="M14 3v5h5M8 12h8m-8 4h6"/></svg>
+                        <h3>شفافیت در خرید</h3><p>بررسی مشخصات، هزینه‌ها و شرایط تحویل پیش از تصمیم‌گیری.</p>
+                    </li>
+                    <li>
+                        <svg class="benefit-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6H4v12l4-3h12V6Z"/><path d="M8 10h8m-8 2h5"/></svg>
+                        <h3>مشاوره تخصصی</h3><p>مقایسهٔ مدل‌ها بر اساس بودجه، کاربری و اولویت‌های شما.</p>
+                    </li>
+                    <li id="after-sales">
+                        <svg class="benefit-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 7a5 5 0 0 1 6-4l-3 3 1 2 2 1 3-3a5 5 0 0 1-6 6l-8 8a2 2 0 0 1-3-3l8-8V7Z"/></svg>
+                        <h3>خدمات پس از فروش</h3><p>راهنمای بررسی پوشش ضمانت، سرویس‌های دوره‌ای و تأمین قطعات.</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="home-section presale-section" id="presale" aria-labelledby="presale-title">
+            <div class="section-shell presale-panel">
+                <div class="presale-copy">
+                    <h2 id="presale-title">آخرین طرح‌های پیش‌فروش</h2>
+                    <p>جزئیات طرح‌ها، مهلت ثبت‌نام و شرایط تحویل پس از اعلام رسمی در این بخش منتشر می‌شود.</p>
+                    <a class="section-link" href="#products">مشاهدهٔ خودروها <span aria-hidden="true">←</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="home-section blog-section" id="blog" aria-labelledby="blog-title">
+            <div class="section-shell">
+                <div class="blog-heading">
+                    <p>بلاگ پازن خودرو</p>
+                    <h2 id="blog-title">آخرین <span>اخبار</span></h2>
+                </div>
+                <div class="blog-grid">
+                    <article>
+                        <details>
+                            <summary>
+                                <img src="/images/blog-3.jpg" alt="" loading="lazy">
+                                <span class="blog-caption">
+                                    <span class="blog-category">خودروهای هیبریدی</span>
+                                    <span class="blog-title">پیش از خرید خودروی هیبریدی چه چیزهایی را بررسی کنیم؟</span>
+                                </span>
+                                <span class="blog-read" aria-hidden="true">←</span>
+                            </summary>
+                            <p>مصرف خودرو را برای مسیرهای معمول خودتان مقایسه کنید. پوشش ضمانت باتری و دسترسی به تعمیرکار متخصص را هم پیش از خرید بررسی کنید.</p>
+                        </details>
+                    </article>
+                    <article>
+                        <details>
+                            <summary>
+                                <img src="/images/blog-4.jpg" alt="" loading="lazy">
+                                <span class="blog-caption">
+                                    <span class="blog-category">پیش‌فروش</span>
+                                    <span class="blog-title">در قرارداد پیش‌فروش دنبال چه بندهایی بگردیم؟</span>
+                                </span>
+                                <span class="blog-read" aria-hidden="true">←</span>
+                            </summary>
+                            <p>زمان تحویل، نحوهٔ تعیین قیمت نهایی و شرایط انصراف را از روی قرارداد بررسی کنید. رسیدهای پرداخت و نسخهٔ امضاشده را نگه دارید.</p>
+                        </details>
+                    </article>
+                    <article>
+                        <details>
+                            <summary>
+                                <img src="/images/blog-5.jpg" alt="" loading="lazy">
+                                <span class="blog-caption">
+                                    <span class="blog-category">راهنمای خرید</span>
+                                    <span class="blog-title">چطور یک شاسی‌بلند مناسب انتخاب کنیم؟</span>
+                                </span>
+                                <span class="blog-read" aria-hidden="true">←</span>
+                            </summary>
+                            <p>فضای کابین و صندوق، دید راننده و راحتی پارک را با نیاز روزمرهٔ خود بسنجید. اگر سفر خارج از شهر دارید، نوع مسیر و دسترسی به سرویس را هم در نظر بگیرید.</p>
+                        </details>
+                    </article>
+                    <article>
+                        <details>
+                            <summary>
+                                <img src="/images/blog-6.jpg" alt="" loading="lazy">
+                                <span class="blog-caption">
+                                    <span class="blog-category">هزینه‌های خودرو</span>
+                                    <span class="blog-title">برای بودجهٔ خرید خودرو چه هزینه‌هایی را حساب کنیم؟</span>
+                                </span>
+                                <span class="blog-read" aria-hidden="true">←</span>
+                            </summary>
+                            <p>هزینهٔ خرید، بیمه، سوخت و سرویس‌های دوره‌ای را کنار هم بگذارید.</p>
+                        </details>
+                    </article>
+                    <article>
+                        <details>
+                            <summary>
+                                <img src="/images/blog-7.jpg" alt="" loading="lazy">
+                                <span class="blog-caption">
+                                    <span class="blog-category">تحویل خودرو</span>
+                                    <span class="blog-title">در زمان تحویل خودرو چه مواردی را بررسی کنیم؟</span>
+                                </span>
+                                <span class="blog-read" aria-hidden="true">←</span>
+                            </summary>
+                            <p>مدارک، تجهیزات همراه و وضعیت بدنه را با موارد ثبت‌شده در قرارداد تطبیق دهید.</p>
+                        </details>
+                    </article>
+                    <article>
+                        <details>
+                            <summary>
+                                <img src="/images/blog-8.jpg" alt="" loading="lazy">
+                                <span class="blog-caption">
+                                    <span class="blog-category">سرویس و نگهداری</span>
+                                    <span class="blog-title">برای اولین سرویس خودرو چه مدارکی لازم است؟</span>
+                                </span>
+                                <span class="blog-read" aria-hidden="true">←</span>
+                            </summary>
+                            <p>دفترچهٔ راهنما و مدارک ضمانت را همراه داشته باشید و زمان سرویس را از برنامهٔ نگهداری همان مدل بررسی کنید.</p>
+                        </details>
+                    </article>
+                </div>
+                <div class="blog-pagination" role="group" aria-label="موقعیت نمایش مطالب" hidden></div>
+            </div>
+        </section>
+
+        <section class="home-section faq-section" id="faq" aria-labelledby="faq-title">
+            <div class="section-shell faq-panel">
+                <h2 id="faq-title">سوالات متداول</h2>
+                <div class="faq-list">
+                    <details name="purchase-faq">
+                        <summary>طرح‌های پیش‌فروش از کجا اعلام می‌شوند؟</summary>
+                        <p>شرایط و مهلت ثبت‌نام هر طرح پس از اعلام رسمی در بخش <a href="#presale">آخرین طرح‌های پیش‌فروش</a> منتشر می‌شود.</p>
+                    </details>
+                    <details name="purchase-faq">
+                        <summary>قبل از انتخاب خودرو چه مواردی را مقایسه کنم؟</summary>
+                        <p>بودجه، مصرف سوخت، فضای کابین و امکانات مدل‌های مختلف را بر اساس استفادهٔ روزمره مقایسه کنید.</p>
+                    </details>
+                    <details name="purchase-faq">
+                        <summary>شرایط انصراف از خرید را کجا ببینم؟</summary>
+                        <p>بند انصراف در قرارداد را بررسی کنید. مهلت انصراف، هزینه‌های احتمالی و نحوهٔ بازپرداخت باید در همان قرارداد مشخص شده باشند.</p>
+                    </details>
+                </div>
+                <div class="faq-list">
+                    <details name="purchase-faq">
+                        <summary>شرایط ضمانت خودروها یکسان است؟</summary>
+                        <p>مدت و پوشش ضمانت را در مدارک همان خودرو بررسی کنید. شرایط ممکن است بر اساس مدل و طرح فروش متفاوت باشد.</p>
+                    </details>
+                    <details name="purchase-faq">
+                        <summary>در زمان تحویل خودرو چه چیزهایی را بررسی کنم؟</summary>
+                        <p>وضعیت بدنه، تجهیزات همراه و مدارک خودرو را با قرارداد تطبیق دهید و هر مغایرتی را در صورت‌جلسهٔ تحویل ثبت کنید.</p>
+                    </details>
+                    <details name="purchase-faq">
+                        <summary>زمان اولین سرویس خودرو را از کجا بفهمم؟</summary>
+                        <p>فاصلهٔ زمانی یا کیلومتر اولین سرویس در دفترچهٔ راهنمای همان مدل آمده است. شرایط ثبت سرویس را در مدارک ضمانت هم بررسی کنید.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <template id="land-cruiser-details">
+            <article class="product-card">
+                        <img src="/images/lc300-desktop-1.webp" alt="تویوتا لندکروزر ۳۰۰ مدل ۲۰۲۶" width="1920" height="700" loading="lazy" decoding="async">
+                        <div class="product-copy">
+                            <p class="model-name" lang="en" dir="ltr">TOYOTA LAND CRUISER 300 VXR</p>
+                            <h3>تویوتا لندکروزر ۳۰۰ مدل ۲۰۲۶</h3>
+                            <dl class="product-specs">
+                                <div><dt>توان</dt><dd>۴۰۹ اسب‌بخار</dd></div>
+                                <div><dt>گشتاور</dt><dd>۶۵۰ نیوتن‌متر</dd></div>
+                                <div><dt>گیربکس</dt><dd>اتوماتیک</dd></div>
+                            </dl>
+                        </div>
+                    </article>
+        </template>
+
+        <dialog class="vehicle-dialog" aria-labelledby="vehicle-dialog-title">
+            <form method="dialog">
+                <button class="dialog-close" type="submit" autofocus>بستن</button>
+            </form>
+            <img src="/images/camry-desktop.webp" alt="" width="1920" height="700">
+            <div class="dialog-copy">
+                <p class="model-name" lang="en" dir="ltr"></p>
+                <h2 id="vehicle-dialog-title"></h2>
+                <dl class="product-specs dialog-specs"></dl>
+            </div>
+        </dialog>
     </main>
-
+    <footer class="site-footer">
+        <div class="section-shell footer-inner">
+            <div class="footer-brand">
+                <a href="#home"><img src="/images/header-logo.svg" alt="پازن خودرو" width="187" height="64"></a>
+                <p>واردات و عرضهٔ خودروهای سواری</p>
+            </div>
+            <nav class="footer-links" aria-labelledby="footer-links-title">
+                <h2 id="footer-links-title">دسترسی سریع</h2>
+                <a href="#about">درباره ما</a>
+                <a href="#products">محصولات</a>
+                <a href="#presale">پیش‌فروش</a>
+                <a href="#blog">بلاگ</a>
+                <a href="#faq">سوالات متداول</a>
+            </nav>
+            <div class="footer-contact">
+                <h2>اطلاعات تماس نمونه</h2>
+                <address>
+                    <p>تهران، خیابان نمونه، پلاک ۱۲</p>
+                    <p>تلفن <bdi dir="ltr">۰۲۱ ۰۰۰۰ ۰۰۰۰</bdi></p>
+                </address>
+            </div>
+            <nav class="footer-links" aria-labelledby="footer-social-title">
+                <h2 id="footer-social-title">شبکه‌های اجتماعی</h2>
+                <a href="https://www.instagram.com/">اینستاگرام</a>
+                <a href="https://telegram.org/">تلگرام</a>
+                <a href="https://www.linkedin.com/">لینکدین</a>
+            </nav>
+            <div class="footer-bottom">
+                <small>© پازن خودرو</small>
+                <a href="#home">بازگشت به بالا ↑</a>
+            </div>
+        </div>
+    </footer>
     <script type="module" src="/src/scripts/main.js"></script>
 </body>
 </html>
