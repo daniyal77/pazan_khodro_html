@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#122033">
+    <meta name="description" content="فهرست خودروهای پاژن خودرو را مرور کنید و مدل‌ها را بر اساس برند، نوع بدنه و پیشرانه فیلتر کنید.">
+    <title>خودروهای پاژن خودرو</title>
+    <link rel="stylesheet" href="/src/styles/main.css">
+    <link rel="stylesheet" href="/src/styles/vehicle-listing.css">
+    <script type="module" src="/src/scripts/modules/vehicle-listing.js"></script>
+</head>
+<body>
+    <a class="listing-skip" href="#listing">رفتن به فهرست خودروها</a>
+    <header class="site-header" id="home">
+        <div class="wrap header-inner">
+            <a class="wordmark" href="/" aria-label="پاژن خودرو، صفحه اصلی"><span class="mark" aria-hidden="true"></span><span>پاژن خودرو<small lang="en">PAZAN KHODRO</small></span></a>
+            <button type="button" class="menu-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="باز کردن منو" hidden><span></span><span></span><span></span></button>
+            <nav id="primary-navigation" aria-label="منوی اصلی">
+                <a href="/">خانه</a>
+                <a href="/vehicles/" aria-current="page">خودروها</a>
+                <a href="/sales/">شرایط فروش</a>
+                <a href="/#after-sales">خدمات</a>
+                <a href="/#blog">اخبار و مقالات</a>
+                <a href="/#about">درباره ما</a>
+                <a href="/#contact">تماس با ما</a>
+            </nav>
+            <div class="header-actions"><a href="/#contact">تماس با فروش</a><a class="button gold" href="/#purchase">درخواست خرید</a></div>
+        </div>
+        <div class="menu-backdrop" aria-hidden="true"></div>
+    </header>
+    <main id="listing" class="vehicle-listing" tabindex="-1">
+        <div class="wrap vehicle-intro">
+            <nav class="vehicle-breadcrumb" aria-label="مسیر صفحه"><a href="/">خانه</a> / <span aria-current="page">خودروها</span></nav>
+            <h1 id="listing-title">خودروهای پاژن خودرو</h1>
+            <p>با مجموعه خودروهای وارداتی ما آشنا شوید.</p>
+        </div>
+
+        <form class="vehicle-filters" data-filters aria-label="فیلتر خودروها" hidden>
+            <div class="wrap">
+                <div class="brand-options" role="group" aria-label="انتخاب سریع برند">
+                    <button type="button" data-brand-option="" aria-pressed="true">همه خودروها</button>
+                    <button type="button" data-brand-option="toyota" aria-pressed="false"><strong lang="en">TOYOTA</strong>تویوتا</button>
+                    <button type="button" data-brand-option="hyundai" aria-pressed="false"><strong lang="en">HYUNDAI</strong>هیوندای</button>
+                    <button type="button" data-brand-option="kia" aria-pressed="false"><strong lang="en">KIA</strong>کیا</button>
+                </div>
+                <div class="listing-selects">
+                    <label>برند خودرو<select name="brand"><option value="">همه برندها</option><option value="toyota">تویوتا</option><option value="hyundai">هیوندای</option><option value="kia">کیا</option></select></label>
+                    <label>نوع بدنه<select name="body"><option value="">همه بدنه‌ها</option><option value="suv">کراس‌اوور</option><option value="sedan">سدان</option></select></label>
+                    <label>نوع پیشرانه<select name="powertrain"><option value="">همه پیشرانه‌ها</option><option value="hybrid">هیبریدی</option><option value="gasoline">بنزینی</option></select></label>
+                </div>
+                <div class="listing-summary">
+                    <p role="status" data-result-count></p>
+                    <button type="button" class="text-link" data-reset-filters>پاک کردن فیلترها</button>
+                </div>
+            </div>
+        </form>
+
+        <section class="wrap listing-results" aria-labelledby="listing-title">
+            <div class="listing-grid">
+                    <article class="listing-card" data-vehicle-card data-brand="toyota" data-body="suv" data-powertrain="hybrid">
+                        <div class="listing-photo"><img src="/images/homepage/sale-rav4.png" alt="" decoding="async"><span class="listing-photo-label">تصویر نمونه</span></div>
+                        <div>
+                            <p class="listing-brand" lang="en">TOYOTA</p>
+                            <h3>تویوتا کرولا کراس</h3>
+                            <p class="listing-model" lang="en">Corolla Cross</p>
+                        </div>
+                        <div class="listing-price"><span>قیمت خودرو</span><a href="/#contact" aria-label="استعلام قیمت تویوتا کرولا کراس">استعلام قیمت</a></div>
+                        <details>
+                            <summary class="button navy">مشاهده مشخصات</summary>
+                            <dl>
+                                <div><dt>نوع بدنه</dt><dd>کراس‌اوور</dd></div>
+                                <div><dt>پیشرانه</dt><dd>هیبریدی</dd></div>
+                            </dl>
+                        </details>
+                    </article>
+                    <article class="listing-card" data-vehicle-card data-brand="hyundai" data-body="suv" data-powertrain="gasoline">
+                        <div class="listing-photo"><img src="/images/homepage/vehicle.png" alt="" decoding="async"><span class="listing-photo-label">تصویر نمونه</span></div>
+                        <div>
+                            <p class="listing-brand" lang="en">HYUNDAI</p>
+                            <h3>هیوندای توسان</h3>
+                            <p class="listing-model" lang="en">Tucson</p>
+                        </div>
+                        <div class="listing-price"><span>قیمت خودرو</span><a href="/#contact" aria-label="استعلام قیمت هیوندای توسان">استعلام قیمت</a></div>
+                        <details>
+                            <summary class="button navy">مشاهده مشخصات</summary>
+                            <dl>
+                                <div><dt>نوع بدنه</dt><dd>کراس‌اوور</dd></div>
+                                <div><dt>پیشرانه</dt><dd>بنزینی</dd></div>
+                            </dl>
+                        </details>
+                    </article>
+                    <article class="listing-card" data-vehicle-card data-brand="kia" data-body="suv" data-powertrain="gasoline">
+                        <div class="listing-photo"><img src="/images/homepage/sale-rx.png" alt="" decoding="async"><span class="listing-photo-label">تصویر نمونه</span></div>
+                        <div>
+                            <p class="listing-brand" lang="en">KIA</p>
+                            <h3>کیا اسپورتیج</h3>
+                            <p class="listing-model" lang="en">Sportage</p>
+                        </div>
+                        <div class="listing-price"><span>قیمت خودرو</span><a href="/#contact" aria-label="استعلام قیمت کیا اسپورتیج">استعلام قیمت</a></div>
+                        <details>
+                            <summary class="button navy">مشاهده مشخصات</summary>
+                            <dl>
+                                <div><dt>نوع بدنه</dt><dd>کراس‌اوور</dd></div>
+                                <div><dt>پیشرانه</dt><dd>بنزینی</dd></div>
+                            </dl>
+                        </details>
+                    </article>
+                    <article class="listing-card" data-vehicle-card data-brand="toyota" data-body="sedan" data-powertrain="hybrid">
+                        <div class="listing-photo"><img src="/images/index-corolla.webp" alt="" decoding="async" loading="lazy"><span class="listing-photo-label">تصویر نمونه</span></div>
+                        <div>
+                            <p class="listing-brand" lang="en">TOYOTA</p>
+                            <h3>تویوتا لوین</h3>
+                            <p class="listing-model" lang="en">Levin</p>
+                        </div>
+                        <div class="listing-price"><span>قیمت خودرو</span><a href="/#contact" aria-label="استعلام قیمت تویوتا لوین">استعلام قیمت</a></div>
+                        <details>
+                            <summary class="button navy">مشاهده مشخصات</summary>
+                            <dl>
+                                <div><dt>نوع بدنه</dt><dd>سدان</dd></div>
+                                <div><dt>پیشرانه</dt><dd>هیبریدی</dd></div>
+                            </dl>
+                        </details>
+                    </article>
+                    <article class="listing-card" data-vehicle-card data-brand="hyundai" data-body="sedan" data-powertrain="gasoline">
+                        <div class="listing-photo"><img src="/images/index-camry.webp" alt="" decoding="async" loading="lazy"><span class="listing-photo-label">تصویر نمونه</span></div>
+                        <div>
+                            <p class="listing-brand" lang="en">HYUNDAI</p>
+                            <h3>هیوندای النترا</h3>
+                            <p class="listing-model" lang="en">Elantra</p>
+                        </div>
+                        <div class="listing-price"><span>قیمت خودرو</span><a href="/#contact" aria-label="استعلام قیمت هیوندای النترا">استعلام قیمت</a></div>
+                        <details>
+                            <summary class="button navy">مشاهده مشخصات</summary>
+                            <dl>
+                                <div><dt>نوع بدنه</dt><dd>سدان</dd></div>
+                                <div><dt>پیشرانه</dt><dd>بنزینی</dd></div>
+                            </dl>
+                        </details>
+                    </article>
+                    <article class="listing-card" data-vehicle-card data-brand="kia" data-body="sedan" data-powertrain="gasoline">
+                        <div class="listing-photo"><img src="/images/camry-desktop.webp" alt="" decoding="async" loading="lazy"><span class="listing-photo-label">تصویر نمونه</span></div>
+                        <div>
+                            <p class="listing-brand" lang="en">KIA</p>
+                            <h3>کیا K5</h3>
+                            <p class="listing-model" lang="en">K5</p>
+                        </div>
+                        <div class="listing-price"><span>قیمت خودرو</span><a href="/#contact" aria-label="استعلام قیمت کیا K5">استعلام قیمت</a></div>
+                        <details>
+                            <summary class="button navy">مشاهده مشخصات</summary>
+                            <dl>
+                                <div><dt>نوع بدنه</dt><dd>سدان</dd></div>
+                                <div><dt>پیشرانه</dt><dd>بنزینی</dd></div>
+                            </dl>
+                        </details>
+                    </article>
+            </div>
+            <div class="listing-empty" data-empty-results hidden>
+                <h2>خودرویی یافت نشد</h2>
+                <p>فیلترهای انتخابی را تغییر دهید تا خودروهای بیشتری را ببینید.</p>
+                <button type="button" class="button navy" data-reset-filters>پاک کردن فیلترها و نمایش همه</button>
+            </div>
+            <p class="listing-note">اطلاعات خودروها نمونه است. برای تأیید مشخصات، قیمت و وضعیت عرضه با بخش فروش تماس بگیرید.</p>
+            <aside class="listing-cta" aria-labelledby="listing-consultation">
+                <div>
+                    <h2 id="listing-consultation">برای انتخاب خودرو نیاز به مشاوره دارید؟</h2>
+                    <p>کارشناسان فروش پاژن خودرو آماده پاسخ‌گویی به شما هستند.</p>
+                </div>
+                <a class="button gold" href="/#contact">تماس با کارشناسان فروش</a>
+            </aside>
+        </section>
+    </main>
+    <footer id="contact">
+        <div class="wrap footer-grid">
+            <div><a class="wordmark" href="/"><span class="mark" aria-hidden="true"></span><span>پاژن خودرو<small lang="en">PAZAN KHODRO</small></span></a><p>واردات و عرضه خودروهای سواری</p></div>
+            <div><h2>دسترسی سریع</h2><a href="/vehicles/">خودروها</a><a href="/#presale">شرایط فروش</a><a href="/#after-sales">خدمات</a></div>
+            <div><h2>شرکت</h2><a href="/#about">درباره ما</a><a href="/#blog">اخبار و مقالات</a></div>
+            <div><h2>ارتباط با ما</h2><p>اطلاعات تماس در انتظار تأیید است.</p></div>
+        </div>
+        <p class="wrap footer-note">تمام حقوق این وب‌سایت متعلق به پاژن خودرو است.</p>
+    </footer>
+</body>
+</html>

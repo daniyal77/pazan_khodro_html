@@ -1,0 +1,74 @@
+﻿<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#191511">
+    <title>پازن خودرو</title>
+</head>
+<body>
+    <header class="site-header">
+        <a class="wordmark" href="#home">
+            <strong>پازن خودرو</strong>
+            <span lang="en" dir="ltr">PAZAN KHODRO</span>
+        </a>
+        <nav aria-label="منوی اصلی">
+            <a href="#home">صفحه اصلی</a>
+            <a href="#products">محصولات</a>
+            <span>فروش</span>
+            <span>خدمات پس از فروش</span>
+            <span>بلاک</span>
+            <span>ارتباط با ما</span>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home" aria-label="خودروهای منتخب پازن">
+            <div class="hero-media" aria-hidden="true">
+                <img class="is-current" src="/images/camry-desktop.webp" alt="" fetchpriority="high">
+                <img src="/images/lc300-desktop-1.webp" alt="" decoding="async">
+                <img src="/images/leopard8-desktop.webp" alt="" decoding="async">
+            </div>
+
+            <div class="hero-copy" aria-live="polite">
+                <p class="model-name" lang="en" dir="ltr">TOYOTA CAMRY</p>
+                <h1>تویوتا کمری</h1>
+                <button type="button" class="hero-link" aria-haspopup="dialog">معرفی خودرو</button>
+            </div>
+
+            <div class="hero-controls" id="products" role="group" aria-label="انتخاب خودرو">
+                <button type="button" class="step previous" aria-label="خودروی قبلی"></button>
+                <button type="button" class="slide-button" aria-pressed="true" data-model="TOYOTA CAMRY" data-title="تویوتا کمری">کمری</button>
+                <button type="button" class="slide-button" aria-pressed="false" data-model="TOYOTA LAND CRUISER 300" data-title="تویوتا لندکروزر ۳۰۰">لندکروزر</button>
+                <button type="button" class="slide-button" aria-pressed="false" data-model="BYD LEOPARD 8" data-title="بی‌وای‌دی لئوپارد ۸">لئوپارد ۸</button>
+                <button type="button" class="step next" aria-label="خودروی بعدی"></button>
+            </div>
+        </section>
+
+        <section class="about" id="about" aria-labelledby="about-title">
+            <div class="about-panel">
+                <div class="about-identity">
+                    <p class="about-label">درباره ما</p>
+                    <h2 id="about-title">پازن خودرو</h2>
+                    <p class="model-name" lang="en" dir="ltr">PAZAN KHODRO</p>
+                    <p class="about-description">پازن خودرو در زمینهٔ واردات و عرضهٔ خودروهای سواری فعالیت می‌کند. در اینجا می‌توانید با مدل‌های مختلف آشنا شوید و اطلاعات موردنیاز برای انتخاب خودروی متناسب با نیازتان را پیدا کنید.</p>
+                </div>
+                <img class="about-image" src="/images/about-us-index.jpg" alt="یک کامیون و یک خودروی شاسی‌بلند مقابل ساختمان" width="992" height="556" loading="lazy" decoding="async">
+            </div>
+        </section>
+
+        <dialog class="vehicle-dialog" aria-labelledby="vehicle-dialog-title">
+            <form method="dialog">
+                <button class="dialog-close" type="submit" autofocus>بستن</button>
+            </form>
+            <img src="/images/camry-desktop.webp" alt="" width="1920" height="700">
+            <div class="dialog-copy">
+                <p class="model-name" lang="en" dir="ltr"></p>
+                <h2 id="vehicle-dialog-title"></h2>
+            </div>
+        </dialog>
+    </main>
+    <script type="module" src="/src/scripts/main.js"></script>
+</body>
+</html>

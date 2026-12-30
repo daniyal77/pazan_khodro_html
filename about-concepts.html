@@ -1,0 +1,359 @@
+﻿<!doctype html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>طرح‌های درباره ما | پازن خودرو</title>
+    <style>
+        @font-face {
+            font-family: IRANSansX;
+            src: url('/fonts/IRANSansXFaNum-Regular.woff2') format('woff2');
+            font-weight: 400;
+            font-display: swap;
+        }
+
+        @font-face {
+            font-family: IRANSansX;
+            src: url('/fonts/IRANSansXFaNum-ExtraBold.woff2') format('woff2');
+            font-weight: 800;
+            font-display: swap;
+        }
+
+        :root {
+            --ink: #191511;
+            --brand: #F4EADE;
+            font-family: IRANSansX, Tahoma, sans-serif;
+            color: var(--ink);
+            background: white;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+        }
+
+        header,
+        main {
+            width: min(1200px, calc(100% - 40px));
+            margin-inline: auto;
+        }
+
+        header {
+            padding-block: 34px 20px;
+            border-bottom: 1px solid #e6ddd3;
+        }
+
+        h1 {
+            margin: 0 0 16px;
+            font-size: clamp(1.3rem, 3vw, 2rem);
+        }
+
+        nav {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: inherit;
+            background: var(--brand);
+            border-radius: 4px;
+            padding: 8px 13px;
+            font-size: .85rem;
+            text-decoration: none;
+        }
+
+        nav a:hover,
+        nav a:focus-visible {
+            background: var(--ink);
+            color: white;
+        }
+
+        section {
+            padding-block: 34px 50px;
+            border-bottom: 1px solid #e6ddd3;
+        }
+
+        .option {
+            margin: 0 0 22px;
+            font-size: .9rem;
+            font-weight: 800;
+            color: #65584c;
+        }
+
+        .composition img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .copy h3 {
+            font-size: clamp(2.2rem, 5vw, 4.65rem);
+            line-height: 1.15;
+            margin: 10px 0 16px;
+            font-weight: 800;
+        }
+
+        .copy p {
+            max-width: 39ch;
+            margin: 0;
+            line-height: 2.15;
+            color: #514840;
+        }
+
+        .kicker {
+            font-size: .85rem;
+            font-weight: 800;
+        }
+
+        .studio {
+            display: grid;
+            grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
+            gap: clamp(24px, 6vw, 100px);
+            align-items: center;
+            padding: clamp(16px, 4vw, 52px);
+        }
+
+        .studio .copy {
+            border-inline-start: 4px solid var(--brand);
+            padding-inline-start: 22px;
+        }
+
+        .gallery {
+            display: grid;
+            justify-items: center;
+            text-align: center;
+            padding: clamp(22px, 5vw, 64px) 0 0;
+        }
+
+        .gallery .copy p {
+            max-width: 58ch;
+        }
+
+        .gallery img {
+            width: min(100%, 930px);
+            margin-block-start: 24px;
+        }
+
+        .gallery .kicker {
+            display: inline-block;
+            border-bottom: 2px solid #c8a980;
+            padding-bottom: 8px;
+        }
+
+        .overlap {
+            display: grid;
+            grid-template-columns: repeat(12, minmax(0, 1fr));
+            align-items: center;
+            padding-block: 12px;
+        }
+
+        .overlap img {
+            grid-area: 1 / 4 / 2 / -1;
+        }
+
+        .overlap .copy {
+            grid-area: 1 / 1 / 2 / 6;
+            z-index: 1;
+            background: var(--brand);
+            padding: clamp(22px, 3.8vw, 54px);
+        }
+
+        .overlap .copy h3 {
+            font-size: clamp(2.1rem, 4.4vw, 3.8rem);
+        }
+
+        @media (max-width: 740px) {
+
+            .studio,
+            .overlap {
+                display: flex;
+                flex-direction: column;
+                align-items: stretch;
+            }
+
+            .overlap .copy {
+                margin: -20px 10px 0;
+            }
+        }
+
+        .editorial,
+        .caption {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+            gap: clamp(16px, 4vw, 55px);
+            align-items: center;
+        }
+
+        .editorial .copy,
+        .caption .copy {
+            padding-block: 12px;
+        }
+
+        .editorial .copy h3,
+        .caption .copy h3 {
+            font-size: clamp(1.9rem, 3.6vw, 3.4rem);
+        }
+
+        .editorial-title {
+            grid-column: 1 / -1;
+            font-size: clamp(2.6rem, 8vw, 7rem);
+            line-height: 1.15;
+            margin: 0;
+            border-bottom: 1px solid #d5c4b0;
+            padding-bottom: 20px;
+        }
+
+        .editorial img {
+            grid-column: 2;
+        }
+
+        .frame {
+            border: 1px solid #d5c4b0;
+        }
+
+        .frame img {
+            max-width: 930px;
+            margin-inline: auto;
+        }
+
+        .frame .copy {
+            display: grid;
+            grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr);
+            gap: 20px;
+            align-items: center;
+            background: var(--brand);
+            padding: clamp(18px, 4vw, 48px);
+        }
+
+        .frame .copy h3 {
+            margin-bottom: 0;
+            font-size: clamp(2rem, 4vw, 3.8rem);
+        }
+
+        .caption {
+            grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+            align-items: end;
+        }
+
+        .caption .copy {
+            border-top: 4px solid var(--ink);
+        }
+
+        @media (max-width: 740px) {
+
+            .editorial,
+            .frame .copy,
+            .caption {
+                grid-template-columns: 1fr;
+            }
+
+            .editorial img {
+                grid-column: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>طرح‌های پیشنهادی برای «درباره ما»</h1>
+        <nav aria-label="انتخاب طرح">
+            <a href="#studio">۱. دو ستونه</a>
+            <a href="#gallery">۲. تمام‌عرض</a>
+            <a href="#overlap">۳. کارت روی عکس</a>
+            <a href="#editorial">۴. تیتر بالا، متن کنار عکس</a>
+            <a href="#frame">۵. قاب با نوار معرفی</a>
+            <a href="#caption">۶. عکس با حاشیه‌نویسی</a>
+        </nav>
+    </header>
+    <main>
+        <section id="studio" aria-labelledby="studio-title">
+            <h2 class="option" id="studio-title">طرح ۱ · دو ستونه</h2>
+            <div class="composition studio">
+                <div class="copy">
+                    <span class="kicker">درباره ما</span>
+                    <h3>پازن خودرو</h3>
+                    <p>پازن خودرو در زمینهٔ واردات و عرضهٔ خودروهای سواری فعالیت می‌کند. با مدل‌های مختلف آشنا شوید و
+                        خودروی متناسب با نیازتان را انتخاب کنید.</p>
+                </div>
+                <img src="/images/about-us-index.jpg" width="992" height="556"
+                    alt="کامیون و خودروی شاسی‌بلند مقابل ساختمان">
+            </div>
+        </section>
+        <section id="gallery" aria-labelledby="gallery-title">
+            <h2 class="option" id="gallery-title">طرح ۲ · تمام‌عرض</h2>
+            <div class="composition gallery">
+                <div class="copy">
+                    <span class="kicker">درباره ما</span>
+                    <h3>پازن خودرو</h3>
+                    <p>پازن خودرو در زمینهٔ واردات و عرضهٔ خودروهای سواری فعالیت می‌کند. با مدل‌های مختلف آشنا شوید و
+                        خودروی متناسب با نیازتان را انتخاب کنید.</p>
+                </div>
+                <img src="/images/about-us-index.jpg" width="992" height="556"
+                    alt="کامیون و خودروی شاسی‌بلند مقابل ساختمان">
+            </div>
+        </section>
+        <section id="overlap" aria-labelledby="overlap-title">
+            <h2 class="option" id="overlap-title">طرح ۳ · کارت روی عکس</h2>
+            <div class="composition overlap">
+                <img src="/images/about-us-index.jpg" width="992" height="556"
+                    alt="کامیون و خودروی شاسی‌بلند مقابل ساختمان">
+                <div class="copy">
+                    <span class="kicker">درباره ما</span>
+                    <h3>پازن خودرو</h3>
+                    <p>پازن خودرو در زمینهٔ واردات و عرضهٔ خودروهای سواری فعالیت می‌کند. با مدل‌های مختلف آشنا شوید و
+                        خودروی متناسب با نیازتان را انتخاب کنید.</p>
+                </div>
+            </div>
+        </section>
+        <section id="editorial" aria-labelledby="editorial-title">
+            <h2 class="option" id="editorial-title">طرح ۴ · تیتر بالا، متن کنار عکس</h2>
+            <div class="composition editorial">
+                <h3 class="editorial-title">پازن خودرو</h3>
+                <div class="copy">
+                    <span class="kicker">درباره ما</span>
+                    <p>پازن خودرو در زمینهٔ واردات و عرضهٔ خودروهای سواری فعالیت می‌کند. با مدل‌های مختلف آشنا شوید و
+                        خودروی متناسب با نیازتان را انتخاب کنید.</p>
+                </div>
+                <img src="/images/about-us-index.jpg" width="992" height="556"
+                    alt="کامیون و خودروی شاسی‌بلند مقابل ساختمان">
+            </div>
+        </section>
+        <section id="frame" aria-labelledby="frame-title">
+            <h2 class="option" id="frame-title">طرح ۵ · قاب با نوار معرفی</h2>
+            <div class="composition frame">
+                <img src="/images/about-us-index.jpg" width="992" height="556"
+                    alt="کامیون و خودروی شاسی‌بلند مقابل ساختمان">
+                <div class="copy">
+                    <div>
+                        <span class="kicker">درباره ما</span>
+                        <h3>پازن خودرو</h3>
+                    </div>
+                    <p>پازن خودرو در زمینهٔ واردات و عرضهٔ خودروهای سواری فعالیت می‌کند. با مدل‌های مختلف آشنا شوید و
+                        خودروی متناسب با نیازتان را انتخاب کنید.</p>
+                </div>
+            </div>
+        </section>
+        <section id="caption" aria-labelledby="caption-title">
+            <h2 class="option" id="caption-title">طرح ۶ · عکس با حاشیه‌نویسی</h2>
+            <div class="composition caption">
+                <img src="/images/about-us-index.jpg" width="992" height="556"
+                    alt="کامیون و خودروی شاسی‌بلند مقابل ساختمان">
+                <div class="copy">
+                    <span class="kicker">درباره ما</span>
+                    <h3>پازن خودرو</h3>
+                    <p>پازن خودرو در زمینهٔ واردات و عرضهٔ خودروهای سواری فعالیت می‌کند. با مدل‌های مختلف آشنا شوید و
+                        خودروی متناسب با نیازتان را انتخاب کنید.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
