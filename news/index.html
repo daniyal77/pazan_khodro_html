@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="theme-color" content="#122033">
+    <meta name="description" content="اخبار و مقالات پاژن خودرو درباره خرید، فناوری و نگهداری خودرو.">
+    <title>اخبار و مقالات | پاژن خودرو</title>
+    <link rel="stylesheet" href="/src/styles/main.css">
+    <link rel="stylesheet" href="/src/styles/news.css">
+    <script type="module" src="/src/scripts/news.js"></script>
+</head>
+<body>
+    <a class="news-skip" href="#news-content">رفتن به اخبار و مقالات</a>
+    <header class="site-header" id="home">
+        <div class="wrap header-inner">
+            <a class="wordmark" href="/" aria-label="پاژن خودرو، صفحه اصلی"><span class="mark" aria-hidden="true"></span><span>پاژن خودرو<small lang="en">PAZAN KHODRO</small></span></a>
+            <button type="button" class="menu-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="باز کردن منو" hidden><span></span><span></span><span></span></button>
+            <nav id="primary-navigation" aria-label="منوی اصلی">
+                <a href="/">خانه</a>
+                <a href="/vehicles/">خودروها</a>
+                <a href="/sales/">شرایط فروش</a>
+                <a href="/#after-sales">خدمات</a>
+                <a href="/news/" aria-current="page">اخبار و مقالات</a>
+                <a href="/about/">درباره ما</a>
+                <a href="/contact/">تماس با ما</a>
+            </nav>
+            <div class="header-actions"><a href="/contact/">تماس با فروش</a><a class="button gold" href="/#purchase">درخواست خرید</a></div>
+        </div>
+        <div class="menu-backdrop" aria-hidden="true"></div>
+    </header>
+    <main id="news-content" class="news-page" tabindex="-1">
+        <div class="news-wrap">
+            <nav class="news-breadcrumb" aria-label="مسیر صفحه"><a href="/">خانه</a> <span aria-hidden="true">/</span> <span aria-current="page">اخبار و مقالات</span></nav>
+            <section class="news-banner" aria-labelledby="news-title">
+                <h1 id="news-title">اخبار و مقالات</h1>
+                <p>مطالب آموزشی، راهنماهای خرید و اطلاعات کاربردی درباره خودرو</p>
+            </section>
+            <div class="news-layout">
+                <aside class="news-sidebar" aria-label="پیدا کردن مطالب">
+                    <form class="news-search" role="search" aria-label="جست‌وجو در مطالب" data-news-search hidden>
+                        <label for="news-query">جست‌وجو در اخبار</label>
+                        <div>
+                            <input id="news-query" type="search" placeholder="عنوان یا موضوع مطلب" autocomplete="off">
+                            <button type="submit" aria-label="جست‌وجو">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">
+                                    <circle cx="10.5" cy="10.5" r="6.5"/>
+                                    <path d="m16 16 4.5 4.5"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </form>
+                    <div class="news-filter" data-news-filter role="group" aria-labelledby="news-filter-title" hidden>
+                        <h2 id="news-filter-title">دسته‌بندی مطالب</h2>
+                        <div class="news-filter-options">
+                            <button type="button" value="" aria-pressed="true">همه مطالب</button>
+                            <button type="button" value="guide" aria-pressed="false">راهنمای خرید</button>
+                            <button type="button" value="technology" aria-pressed="false">فناوری خودرو</button>
+                            <button type="button" value="care" aria-pressed="false">نگهداری خودرو</button>
+                        </div>
+                    </div>
+                    <section class="news-suggestions" aria-labelledby="news-suggestions">
+                        <h2 id="news-suggestions">مطالب پیشنهادی</h2>
+                        <a href="#hybrid-guide"><img src="/images/homepage/news-vehicle.png" alt="" width="72" height="52" loading="lazy"><span>آشنایی با خودروهای هیبریدی</span></a>
+                        <a href="#family-car"><img src="/images/homepage/sale-rx.png" alt="" width="72" height="52" loading="lazy"><span>راهنمای انتخاب خودروی خانوادگی</span></a>
+                        <a href="#buying-checklist"><img src="/images/index-corolla.webp" alt="" width="72" height="52" loading="lazy"><span>پیش از خرید خودرو چه چیزهایی را بررسی کنیم؟</span></a>
+                    </section>
+                </aside>
+                <section class="news-list" aria-labelledby="news-list">
+                    <h2 id="news-list">آخرین اخبار و مقالات</h2>
+                    <p class="news-note">مطالب آموزشی نمونه</p>
+                    <p class="news-result" role="status" data-news-result></p>
+                    <div class="news-grid">
+                    <article class="news-card" id="imported-cars" data-news-card="guide">
+                        <img src="/images/homepage/sale-rav4.png" alt="" width="440" height="248">
+                        <div class="news-card-content">
+                            <p class="news-category">راهنمای خرید</p>
+                            <h3>آشنایی با خودروهای وارداتی</h3>
+                            <p>چه اطلاعاتی برای مقایسه مدل‌های وارداتی لازم است؟</p>
+                            <details>
+                                <summary>مطالعه مطلب</summary>
+                                <p>ابتدا نوع پیشرانه، تیپ و سال ساخت هر خودرو را دقیق مشخص کنید. سپس امکانات ایمنی، شرایط خدمات و هزینه‌های نگهداری را با نیازهای روزمرهٔ خود بسنجید.</p>
+                            </details>
+                        </div>
+                    </article>
+                    <article class="news-card" id="hybrid-guide" data-news-card="technology">
+                        <img src="/images/homepage/news-vehicle.png" alt="" width="440" height="248">
+                        <div class="news-card-content">
+                            <p class="news-category">فناوری خودرو</p>
+                            <h3>آشنایی با خودروهای هیبریدی</h3>
+                            <p>مروری بر تفاوت هیبریدی، پلاگین هیبریدی و برقی</p>
+                            <details>
+                                <summary>مطالعه مطلب</summary>
+                                <p>در خودروی هیبریدی معمولی، باتری از طریق موتور و بازیابی انرژی ترمز شارژ می‌شود. پلاگین هیبریدی امکان شارژ از منبع بیرونی را هم دارد. دسترسی به شارژ و نوع مسیرهای روزانه در انتخاب بین این گزینه‌ها اهمیت دارد.</p>
+                            </details>
+                        </div>
+                    </article>
+                    <article class="news-card" id="family-car" data-news-card="guide">
+                        <img src="/images/homepage/sale-rx.png" alt="" loading="lazy" width="440" height="248">
+                        <div class="news-card-content">
+                            <p class="news-category">راهنمای خرید</p>
+                            <h3>راهنمای انتخاب خودروی خانوادگی</h3>
+                            <p>فضای کابین، صندوق و ایمنی را در کنار هم بررسی کنید.</p>
+                            <details>
+                                <summary>مطالعه مطلب</summary>
+                                <p>تعداد سرنشینان، فضای نصب صندلی کودک و دسترسی به صندوق را در نظر بگیرید. هنگام بازدید، دید راننده و راحتی سوار و پیاده شدن را هم بررسی کنید.</p>
+                            </details>
+                        </div>
+                    </article>
+                    <article class="news-card" id="driver-assistance" data-news-card="technology">
+                        <img src="/images/homepage/news-interior.png" alt="" loading="lazy" width="440" height="248">
+                        <div class="news-card-content">
+                            <p class="news-category">فناوری خودرو</p>
+                            <h3>آشنایی با امکانات ایمنی خودرو</h3>
+                            <p>سامانه‌های کمک‌راننده در چه موقعیت‌هایی کاربرد دارند؟</p>
+                            <details>
+                                <summary>مطالعه مطلب</summary>
+                                <p>ترمز اضطراری، هشدار نقطهٔ کور و هشدار خروج از خط هرکدام برای شرایط مشخصی طراحی شده‌اند. دفترچهٔ خودرو محدودیت‌ها و شیوهٔ فعال‌سازی این سامانه‌ها را توضیح می‌دهد.</p>
+                            </details>
+                        </div>
+                    </article>
+                    <article class="news-card" id="buying-checklist" data-news-card="guide">
+                        <img src="/images/index-corolla.webp" alt="" loading="lazy" width="440" height="248">
+                        <div class="news-card-content">
+                            <p class="news-category">راهنمای خرید</p>
+                            <h3>پیش از خرید خودرو چه چیزهایی را بررسی کنیم؟</h3>
+                            <p>چک‌لیست بررسی مدارک، وضعیت خودرو و هزینهٔ مالکیت</p>
+                            <details>
+                                <summary>مطالعه مطلب</summary>
+                                <p>مدارک و شماره شناسایی خودرو را با هم تطبیق دهید. وضعیت بدنه، سوابق سرویس و شرایط ضمانت را بررسی کنید و هزینهٔ بیمه و سرویس دوره‌ای را هم در بودجه بگنجانید.</p>
+                            </details>
+                        </div>
+                    </article>
+                    <article class="news-card" id="cabin-care" data-news-card="care">
+                        <img src="/images/blog-6.jpg" alt="" loading="lazy" width="440" height="248">
+                        <div class="news-card-content">
+                            <p class="news-category">نگهداری خودرو</p>
+                            <h3>راهنمای نگهداری کابین خودرو</h3>
+                            <p>نکاتی برای تمیز کردن سطوح و محافظت از فضای داخلی</p>
+                            <details>
+                                <summary>مطالعه مطلب</summary>
+                                <p>روش تمیزکاری را بر اساس جنس روکش و دستور سازنده انتخاب کنید. دستمال نرم و پاک‌کنندهٔ سازگار را ابتدا روی قسمت کوچکی امتحان کنید.</p>
+                            </details>
+                        </div>
+                    </article>
+                    <article class="news-card" id="regular-maintenance" data-news-card="care">
+                        <img src="/images/homepage/service.png" alt="" loading="lazy" width="440" height="248">
+                        <div class="news-card-content">
+                            <p class="news-category">نگهداری خودرو</p>
+                            <h3>سرویس دوره‌ای خودرو شامل چه مواردی است؟</h3>
+                            <p>از بررسی تایر تا رعایت برنامهٔ سرویس سازنده</p>
+                            <details>
+                                <summary>مطالعه مطلب</summary>
+                                <p>فاصلهٔ سرویس را با توجه به زمان، کارکرد و شرایط استفاده از دفترچهٔ خودرو بخوانید. بازدید تایر، سامانه ترمز و سطح مایعات را در برنامهٔ نگهداری قرار دهید.</p>
+                            </details>
+                        </div>
+                    </article>
+                    <article class="news-card" id="fuel-consumption" data-news-card="technology">
+                        <img src="/images/index-camry.webp" alt="" loading="lazy" width="440" height="248">
+                        <div class="news-card-content">
+                            <p class="news-category">فناوری خودرو</p>
+                            <h3>چه عواملی بر مصرف سوخت اثر می‌گذارند؟</h3>
+                            <p>نقش شیوهٔ رانندگی، مسیر و وضعیت خودرو در مصرف سوخت</p>
+                            <details>
+                                <summary>مطالعه مطلب</summary>
+                                <p>سرعت یکنواخت، فشار باد مناسب و پرهیز از بار اضافی به مدیریت مصرف کمک می‌کند. مصرف واقعی در ترافیک، مسیر شیب‌دار و هوای سرد می‌تواند با عدد کاتالوگ تفاوت داشته باشد.</p>
+                            </details>
+                        </div>
+                    </article>
+                    <article class="news-card" id="lights" data-news-card="care">
+                        <img src="/images/blog-8.jpg" alt="" loading="lazy" width="440" height="248">
+                        <div class="news-card-content">
+                            <p class="news-category">نگهداری خودرو</p>
+                            <h3>راهنمای بررسی چراغ‌های خودرو</h3>
+                            <p>پیش از سفر چراغ‌ها و علائم خودرو را بررسی کنید.</p>
+                            <details>
+                                <summary>مطالعه مطلب</summary>
+                                <p>عملکرد چراغ جلو، چراغ ترمز و راهنماها را در فضای امن بررسی کنید. برای تنظیم ارتفاع نور از دستورالعمل سازنده یا خدمات فنی کمک بگیرید.</p>
+                            </details>
+                        </div>
+                    </article>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </main>
+    <!-- include: footer -->
+</body>
+</html>
