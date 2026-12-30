@@ -50,6 +50,7 @@ export default defineConfig(({ mode }) => ({
                     projectPath('./vehicles/index.html'),
                     projectPath('./sales/index.html'),
                     projectPath('./contact/index.html'),
+                    projectPath('./about/index.html'),
                 ],
             },
         },
