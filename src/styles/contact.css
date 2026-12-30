@@ -1,0 +1,67 @@
+﻿.contact-layout {
+    --contact-background: #09131f;
+    --contact-panel: #101d2c;
+    --contact-border: #344255;
+    --contact-muted: #c5d0df;
+    --contact-gutter: clamp(16px, 4vw, 56px);
+    color: white;
+    background: var(--contact-background);
+}
+
+.contact-layout .site-header {
+    background: var(--contact-background);
+    border-block-end: 1px solid var(--contact-border);
+}
+
+.contact-layout .header-inner { min-height: 64px; }
+.contact-layout .header-actions .button { min-width: 0; min-height: 38px; padding-inline: 14px; }
+.contact-layout .wordmark { font-size: 19px; }
+.contact-layout .wordmark small { font-size: 9px; }
+.contact-layout .site-header .wrap,
+.contact-wrap {
+    width: min(100% - 2 * var(--contact-gutter), 1328px);
+    margin-inline: auto;
+}
+
+.contact-page { padding-block: clamp(16px, 2.4vw, 32px) 36px; }
+.contact-skip { position: absolute; inset-inline-start: 12px; z-index: 5; padding: 10px; background: white; color: var(--ink); }
+.contact-skip:not(:focus) { clip-path: inset(50%); }
+.contact-grid { display: grid; gap: 16px; }
+.contact-information, .contact-location { display: contents; }
+.contact-intro { grid-row: 1; }
+.contact-hero { grid-row: 2; }
+.contact-sales { grid-row: 3; }
+.contact-central { grid-row: 4; }
+.contact-office { grid-row: 5; }
+.contact-intro nav { color: var(--contact-muted); font-size: 12px; }
+.contact-intro nav a:hover { text-decoration: underline; }
+.contact-intro h1 { margin-block: 8px; font-size: clamp(28px, 4vw, 52px); line-height: 1.3; }
+.contact-intro p, .contact-card p, .contact-card dd, .contact-actions p { color: var(--contact-muted); font-size: 14px; }
+.contact-intro p { max-width: 46ch; }
+.contact-hero { position: relative; margin: 0; min-width: 0; overflow: hidden; border-radius: 13px; background: var(--contact-panel); }
+.contact-hero img { width: 100%; height: auto; aspect-ratio: 1.85; object-fit: cover; }
+.contact-hero figcaption { position: absolute; inset: auto auto 10px 10px; padding: 4px 9px; border-radius: 4px; background: var(--contact-background); font-size: 11px; }
+.contact-card { padding: clamp(16px, 2vw, 26px); background: var(--contact-panel); border: 1px solid var(--contact-border); border-radius: 12px; }
+.contact-sales { background: linear-gradient(115deg, #30251b, var(--contact-panel)); border-color: #7b6342; }
+.contact-card h2, .contact-actions h2 { margin-block-end: 5px; font-size: clamp(17px, 1.5vw, 22px); }
+.contact-sales h2 { color: var(--gold); }
+.contact-card dl { margin-block-start: 14px; }
+.contact-card dl div { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; padding-block: 7px; }
+.contact-card dl div + div { border-block-start: 1px solid var(--contact-border); }
+.contact-card dt { font-size: 13px; }
+.contact-office { display: grid; gap: 14px; align-items: center; }
+.contact-office img { width: 100%; height: auto; aspect-ratio: 2.15; object-fit: cover; border-radius: 8px; }
+.contact-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; margin-block-start: 22px; padding: clamp(14px, 2vw, 24px); background: linear-gradient(105deg, #30251b, var(--contact-panel)); border: 1px solid #7b6342; border-radius: 12px; }
+.contact-action-links { display: flex; flex: 1 1 100%; flex-wrap: wrap; gap: 8px; }
+.contact-action-links .button { flex: 1 1 128px; min-height: 44px; padding-inline: 12px; }
+
+@media (min-width: 800px) {
+    .contact-grid { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 22px; }
+    .contact-information, .contact-location { display: flex; flex-direction: column; gap: 16px; }
+    .contact-information { justify-content: space-between; }
+    .contact-hero img { aspect-ratio: 2.45; }
+    .contact-office { flex: 1; grid-template-columns: minmax(0, 1fr) minmax(0, 1.65fr); }
+    .contact-actions { margin-block-start: 26px; }
+    .contact-action-links { flex: 0 1 auto; }
+    .contact-action-links .button { flex: 0 1 auto; min-width: 145px; }
+}

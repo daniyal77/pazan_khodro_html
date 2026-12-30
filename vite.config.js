@@ -5,21 +5,16 @@ import tailwindcss from '@tailwindcss/vite';
 
 const projectPath = (path) => fileURLToPath(new URL(path, import.meta.url));
 
-function spikeIncludes() {
-    const partials = new Map([
-        ['header', projectPath('./spike/partials/header.html')],
-        ['footer', projectPath('./spike/partials/footer.html')],
-    ]);
-
+function htmlIncludes(partials) {
     return {
-        name: 'spike-html-includes',
+        name: 'html-includes',
         transformIndexHtml: {
             order: 'pre',
             async handler(html) {
                 for (const match of html.matchAll(/<!--\s*include:\s*(.*?)\s*-->/g)) {
                     const file = partials.get(match[1]);
                     if (!file) {
-                        throw new Error(`Unknown spike HTML partial: ${match[1]}`);
+                        throw new Error(`Unknown HTML partial: ${match[1]}`);
                     }
                     const markup = await readFile(file, 'utf8');
                     html = html.replace(match[0], () => markup.trim());
@@ -39,7 +34,12 @@ function spikeIncludes() {
 export default defineConfig(({ mode }) => ({
     plugins: [
         tailwindcss(),
-        ...(mode === 'spike' ? [spikeIncludes()] : []),
+        htmlIncludes(new Map(mode === 'spike' ? [
+            ['header', projectPath('./spike/partials/header.html')],
+            ['footer', projectPath('./spike/partials/footer.html')],
+        ] : [
+            ['footer', projectPath('./src/partials/footer.html')],
+        ])),
     ],
     ...(mode !== 'spike' && {
         appType: 'mpa',
@@ -49,6 +49,7 @@ export default defineConfig(({ mode }) => ({
                     projectPath('./index.html'),
                     projectPath('./vehicles/index.html'),
                     projectPath('./sales/index.html'),
+                    projectPath('./contact/index.html'),
                 ],
             },
         },
